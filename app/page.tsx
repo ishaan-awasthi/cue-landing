@@ -154,7 +154,7 @@ export default function Home() {
           >
             Real-time coaching through your smart glasses.
             <br />
-            Nudges when you need them — silence when you don&apos;t.
+            Nudges when you need them, silence when you don&apos;t.
           </p>
 
           <div className="fade-in-up delay-3 flex items-center gap-4 mt-2 flex-wrap justify-center">
@@ -305,7 +305,7 @@ export default function Home() {
             },
             {
               icon: "◈",
-              title: "Post-session breakdown",
+              title: "Post-talk breakdown",
               body: "Filler word counts, pause patterns, and engagement heatmaps after every session.",
             },
           ].map((f) => (
