@@ -278,8 +278,8 @@ export default function Home() {
             The most important presentations are the most difficult. Mirrors and
             recordings might help before and after the fact, but not when your
             voice tightens and the room goes cold. Cue sits in your ear and sees
-            the room alongside you, nudging your pace, flagging filler words, and
-            re-engaging a drifting audience — in the moment it matters.
+            the room alongside you, nudging your pace and re-engaging a drifting
+            audience — in the moment it matters.
           </p>
         </div>
 
